@@ -1,0 +1,14 @@
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\SEMANA 6\Lista de Datos\bin\Debug\net10.0\Lista de Datos.exe
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\SEMANA 6\Lista de Datos\bin\Debug\net10.0\Lista de Datos.deps.json
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\SEMANA 6\Lista de Datos\bin\Debug\net10.0\Lista de Datos.runtimeconfig.json
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\SEMANA 6\Lista de Datos\bin\Debug\net10.0\Lista de Datos.dll
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\SEMANA 6\Lista de Datos\bin\Debug\net10.0\Lista de Datos.pdb
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\SEMANA 6\Lista de Datos\obj\Debug\net10.0\Lista de Datos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\SEMANA 6\Lista de Datos\obj\Debug\net10.0\Lista de Datos.AssemblyInfoInputs.cache
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\SEMANA 6\Lista de Datos\obj\Debug\net10.0\Lista de Datos.AssemblyInfo.cs
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\SEMANA 6\Lista de Datos\obj\Debug\net10.0\Lista de Datos.csproj.CoreCompileInputs.cache
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\SEMANA 6\Lista de Datos\obj\Debug\net10.0\Lista de Datos.dll
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\SEMANA 6\Lista de Datos\obj\Debug\net10.0\refint\Lista de Datos.dll
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\SEMANA 6\Lista de Datos\obj\Debug\net10.0\Lista de Datos.pdb
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\SEMANA 6\Lista de Datos\obj\Debug\net10.0\Lista de Datos.genruntimeconfig.cache
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\SEMANA 6\Lista de Datos\obj\Debug\net10.0\ref\Lista de Datos.dll

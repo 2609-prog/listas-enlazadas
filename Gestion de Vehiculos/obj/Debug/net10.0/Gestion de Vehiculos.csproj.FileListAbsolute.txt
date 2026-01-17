@@ -1,0 +1,14 @@
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\SEMANA 6\Gestion de Vehiculos\bin\Debug\net10.0\Gestion de Vehiculos.exe
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\SEMANA 6\Gestion de Vehiculos\bin\Debug\net10.0\Gestion de Vehiculos.deps.json
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\SEMANA 6\Gestion de Vehiculos\bin\Debug\net10.0\Gestion de Vehiculos.runtimeconfig.json
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\SEMANA 6\Gestion de Vehiculos\bin\Debug\net10.0\Gestion de Vehiculos.dll
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\SEMANA 6\Gestion de Vehiculos\bin\Debug\net10.0\Gestion de Vehiculos.pdb
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\SEMANA 6\Gestion de Vehiculos\obj\Debug\net10.0\Gestion de Vehiculos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\SEMANA 6\Gestion de Vehiculos\obj\Debug\net10.0\Gestion de Vehiculos.AssemblyInfoInputs.cache
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\SEMANA 6\Gestion de Vehiculos\obj\Debug\net10.0\Gestion de Vehiculos.AssemblyInfo.cs
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\SEMANA 6\Gestion de Vehiculos\obj\Debug\net10.0\Gestion de Vehiculos.csproj.CoreCompileInputs.cache
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\SEMANA 6\Gestion de Vehiculos\obj\Debug\net10.0\Gestion de Vehiculos.dll
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\SEMANA 6\Gestion de Vehiculos\obj\Debug\net10.0\refint\Gestion de Vehiculos.dll
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\SEMANA 6\Gestion de Vehiculos\obj\Debug\net10.0\Gestion de Vehiculos.pdb
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\SEMANA 6\Gestion de Vehiculos\obj\Debug\net10.0\Gestion de Vehiculos.genruntimeconfig.cache
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\SEMANA 6\Gestion de Vehiculos\obj\Debug\net10.0\ref\Gestion de Vehiculos.dll
